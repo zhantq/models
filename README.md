@@ -1,2 +1,2 @@
 # models
-模型荟萃
+Comfyui模型集合
