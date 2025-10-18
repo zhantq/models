@@ -1,0 +1,49 @@
+# 大型模型文件
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.h5
+*.pb
+*.onnx
+*.tflite
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python相关
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+.venv
+
+# Node.js相关
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 其他
+*.zip
+*.rar
+*.7z
+*.tar.gz
